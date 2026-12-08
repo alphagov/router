@@ -98,6 +98,8 @@ Router's [load balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest
 
 Router doesn't proxy redirect and gone routes to a backend but simply returns the response to the client.
 
+It is possibly to bypass Fastly and hit Router directly by prefixing `www-origin.publishing.service.gov.uk` to the URL path (e.g. https://www-origin.publishing.service.gov.uk/browse/business). This is only available to office IPs/VPN and Fastly IP addresses.
+
 ### Draft stack
 
 The [draft stack](https://docs.publishing.service.gov.uk/manual/content-preview.html) consists of 'draft' deployments of Router,
